@@ -24,12 +24,9 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 * **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
-### Unified Projection Field Theory: Simultaneous Algebraic Derivation of Gravity and Electromagnetism from Orthogonal Projection and Cyclic Frame Operators
-### 統一射影場理論：直交射影と巡回フレーム演算子による重力および電磁場の統一的代数導出
+# Unified Projection Field Theory: Simultaneous Algebraic Derivation of Gravity and Electromagnetism from Orthogonal Projection and Cyclic Frame Operators
+# 統一射影場理論：直交射影と巡回フレーム演算子による重力および電磁場の統一的代数導出
 
-
-
-**License / ライセンス:** [CC0 1.0 Universal (Public Domain Dedication)](https://creativecommons.org/publicdomain/zero/1.0/) 
 **Status / ステータス:** Foundational Mathematical Framework / 基礎数理フレームワーク
 
 ## 0. Axiomatic Core / 公理的コア
