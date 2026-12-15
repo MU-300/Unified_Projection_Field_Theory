@@ -30,6 +30,18 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 **License / ライセンス:** [CC0 1.0 Universal (Public Domain Dedication)](https://creativecommons.org/publicdomain/zero/1.0/) 
 **Status / ステータス:** Foundational Mathematical Framework / 基礎数理フレームワーク
 
+## 0. Axiomatic Core / 公理的コア
+
+> **English:**
+> Instead of observing the world with rulers (continuous metrics) and linear time, we model it as a dynamic discrete system governed by a fundamental cyclic frame rate $`C_n`$ that recovers asymmetry into a principal ideal of a finite manifold group under orthogonal projection:
+> $$P_1 + P_2 = 1, \quad P_1 P_2 = 0$$ 
+
+> **日本語:**
+> 世界を物差し（計量）と連続時間で観察するのでなく、基本フレームレート $`C_n `$ のもと、直交射影分解（ $` P_1 + P_2 = 1,\; P_1 P_2 = 0`$ ）によって非対称を有限多様体群の **単項イデアル** として回収する動的離散システムとする。
+
+---
+
+
 ---
 
 ## Abstract / 要旨
